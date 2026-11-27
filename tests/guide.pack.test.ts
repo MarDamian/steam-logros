@@ -93,3 +93,50 @@ describe('games/index.json', () => {
     expect(index.guides.find((guide) => guide.appid === 2358720)).toMatchObject({ total: 81, classified: 81 });
   });
 });
+
+type ListaSteam = { achievements: { apiName: string; hidden: boolean }[] };
+const leerLista = (appid: number) =>
+  JSON.parse(readFileSync(`server/steam/fixtures/achievement-list-${appid}.json`, 'utf8')) as ListaSteam;
+const listas: Record<number, ListaSteam> = {
+  1151640: leerLista(1151640),
+  2561580: leerLista(2561580),
+  1593500: leerLista(1593500),
+};
+
+describe.each([
+  { appid: 1151640, total: 79, ocultos: 49 },
+  { appid: 2561580, total: 79, ocultos: 49 },
+  { appid: 1593500, total: 37, ocultos: 14 },
+])('paquete $appid', ({ appid, total, ocultos }) => {
+  const pack = parseGuidePack(JSON.parse(readFileSync(`games/${appid}.json`, 'utf8')));
+  const steam = listas[appid]?.achievements ?? [];
+
+  it(`cubre los ${total} logros de Steam, sin sobrantes ni sin clasificar`, () => {
+    expect(steam).toHaveLength(total);
+    expect(Object.keys(pack.achievements).sort()).toEqual(steam.map((a) => a.apiName).sort());
+    expect(Object.values(pack.achievements).filter((e) => e.type === 'sin-clasificar')).toHaveLength(0);
+  });
+
+  it(`los ${ocultos} ocultos traen descripción y los visibles no`, () => {
+    for (const logro of steam) {
+      const tiene = (pack.achievements[logro.apiName]?.description ?? '') !== '';
+      expect(tiene, logro.apiName).toBe(logro.hidden);
+    }
+    expect(steam.filter((a) => a.hidden)).toHaveLength(ocultos);
+  });
+
+  it('todos explican cómo conseguirlos y los perdibles avisan', () => {
+    for (const [apiName, entry] of Object.entries(pack.achievements)) {
+      expect((entry.how ?? '').length, apiName).toBeGreaterThan(10);
+      if (entry.type === 'perdible') expect((entry.warning ?? '').length, apiName).toBeGreaterThan(10);
+    }
+  });
+});
+
+describe('las dos versiones de Horizon Zero Dawn', () => {
+  it('dicen lo mismo de cada logro, aunque los apiName sean otros', () => {
+    const vieja = parseGuidePack(JSON.parse(readFileSync('games/1151640.json', 'utf8')));
+    const nueva = parseGuidePack(JSON.parse(readFileSync('games/2561580.json', 'utf8')));
+    expect(Object.values(nueva.achievements)).toEqual(Object.values(vieja.achievements));
+  });
+});

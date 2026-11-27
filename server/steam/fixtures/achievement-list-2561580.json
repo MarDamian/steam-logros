@@ -1,0 +1,480 @@
+{
+  "note": "Lista de logros tal como la devuelve Steam (GetSchemaForGame), recortada: apiName, nombre en inglés y en español, y la marca de oculto. La usan los generadores de tools/ para validar el orden.",
+  "appid": 2561580,
+  "achievements": [
+    {
+      "apiName": "alltrophiesobtained",
+      "english": "All Achievements Obtained",
+      "spanish": "Todos los logros obtenidos",
+      "hidden": false
+    },
+    {
+      "apiName": "stealthkilled10machines",
+      "english": "Stealth killed 10 machines",
+      "spanish": "Muerte sigilosa de 10 máquinas",
+      "hidden": false
+    },
+    {
+      "apiName": "3strikesfromabove",
+      "english": "3 Strikes From Above",
+      "spanish": "3 golpes desde el cielo",
+      "hidden": false
+    },
+    {
+      "apiName": "toreoff10components",
+      "english": "Tore off 10 components",
+      "spanish": "Extracción de 10 componentes",
+      "hidden": false
+    },
+    {
+      "apiName": "10vulnerablemachinekills",
+      "english": "10 Vulnerable machine kills",
+      "spanish": "10 muertes de máq. vulnerables",
+      "hidden": false
+    },
+    {
+      "apiName": "toreoff5heavyweapons",
+      "english": "Tore off 5 heavy weapons",
+      "spanish": "Extracción de 5 armas pesadas",
+      "hidden": false
+    },
+    {
+      "apiName": "7typesofmachineoverridden",
+      "english": "7 types of machine overridden",
+      "spanish": "7 tipos de máquinas saboteadas",
+      "hidden": true
+    },
+    {
+      "apiName": "headshot30humanenemies",
+      "english": "Headshot 30 human enemies",
+      "spanish": "30 muertes humanas por disparos a la cabeza",
+      "hidden": false
+    },
+    {
+      "apiName": "downed23grazerdummies",
+      "english": "Downed 23 Grazer dummies",
+      "spanish": "23 muñecos de Pastadores abatidos",
+      "hidden": false
+    },
+    {
+      "apiName": "firstmodification",
+      "english": "First Modification",
+      "spanish": "Primera modificación",
+      "hidden": false
+    },
+    {
+      "apiName": "allacquisitionmachineskilled",
+      "english": "All Acquisition machines killed",
+      "spanish": "Todas las máquinas de adquisición abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "allreconmachineskilled",
+      "english": "All Recon machines killed",
+      "spanish": "Todas las máquinas de reconocimiento abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "allcombatmachineskilled",
+      "english": "All Combat machines killed",
+      "spanish": "Todas las máquinas de combate abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "alltransportmachineskilled",
+      "english": "All Transport machines killed",
+      "spanish": "Todas las máquinas de transporte abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "reachedlevel10",
+      "english": "Reached level 10",
+      "spanish": "Nivel 10 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "reachedlevel25",
+      "english": "Reached level 25",
+      "spanish": "Nivel 25 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "reachedlevel40",
+      "english": "Reached level 40",
+      "spanish": "Nivel 40 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "reachedlevel50",
+      "english": "Reached level 50",
+      "spanish": "Nivel 50 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "allskillslearned",
+      "english": "All Skills learned",
+      "spanish": "Todas las habilidades aprendidas",
+      "hidden": false
+    },
+    {
+      "apiName": "firsttallneckoverridden",
+      "english": "First Tallneck Overridden",
+      "spanish": "Primer Cuellilargo saboteado",
+      "hidden": true
+    },
+    {
+      "apiName": "firstbanditcampcleared",
+      "english": "First Bandit Camp cleared",
+      "spanish": "Primer campamento bandido despejado",
+      "hidden": true
+    },
+    {
+      "apiName": "firstcoreoverridden",
+      "english": "First Core Overridden",
+      "spanish": "Primer núcleo saboteado",
+      "hidden": true
+    },
+    {
+      "apiName": "allsunsatoneground",
+      "english": "All Suns at one Ground",
+      "spanish": "Todos los Soles de un Terreno",
+      "hidden": true
+    },
+    {
+      "apiName": "blazingsunsatoneground",
+      "english": "Blazing Suns at one Ground",
+      "spanish": "Todos los Soles Abrasadores de un Terreno",
+      "hidden": true
+    },
+    {
+      "apiName": "firstcorruptedzonecleared",
+      "english": "First Corrupted Zone cleared",
+      "spanish": "Primera zona corrompida despejada",
+      "hidden": true
+    },
+    {
+      "apiName": "alltallnecksoverridden",
+      "english": "All Tallnecks Overridden",
+      "spanish": "Todos los Cuellilargos saboteados",
+      "hidden": true
+    },
+    {
+      "apiName": "clearedallthebanditcamps",
+      "english": "Cleared all the Bandit Camps",
+      "spanish": "Todos los campamentos bandidos despejados",
+      "hidden": true
+    },
+    {
+      "apiName": "allcoresoverridden",
+      "english": "All Cores Overridden",
+      "spanish": "Todos los núcleos saboteados",
+      "hidden": true
+    },
+    {
+      "apiName": "allsunsatallgrounds",
+      "english": "All Suns at all Grounds",
+      "spanish": "Todos los Soles de todos los Terrenos",
+      "hidden": true
+    },
+    {
+      "apiName": "blazingsunsatallgrounds",
+      "english": "Blazing Suns at all Grounds",
+      "spanish": "Todos los Soles Abrasadores de todos los Terrenos",
+      "hidden": true
+    },
+    {
+      "apiName": "allcorruptedzonescleared",
+      "english": "All Corrupted Zones cleared",
+      "spanish": "Todas las zonas corrompidas despejadas",
+      "hidden": true
+    },
+    {
+      "apiName": "allmachinescatalogued",
+      "english": "All machines catalogued",
+      "spanish": "Todas las máquinas catalogadas",
+      "hidden": true
+    },
+    {
+      "apiName": "firstvantagefound",
+      "english": "First Vantage found",
+      "spanish": "Primer Observatorio encontrado",
+      "hidden": true
+    },
+    {
+      "apiName": "firstmetalflowerfound",
+      "english": "First Metal Flower found",
+      "spanish": "Primera flor de metal encontrada",
+      "hidden": true
+    },
+    {
+      "apiName": "firstbanukfigurefound",
+      "english": "First Banuk Figure found",
+      "spanish": "Primera figura Banuk encontrada",
+      "hidden": true
+    },
+    {
+      "apiName": "firstancientvesselfound",
+      "english": "First Ancient Vessel found",
+      "spanish": "Primera vasija antigua encontrada",
+      "hidden": true
+    },
+    {
+      "apiName": "allvantagesfound",
+      "english": "All Vantages found",
+      "spanish": "Todos los Observatorios encontrados",
+      "hidden": true
+    },
+    {
+      "apiName": "allmetalflowersfound",
+      "english": "All Metal Flowers found",
+      "spanish": "Todas las flores de metal encontradas",
+      "hidden": true
+    },
+    {
+      "apiName": "allbanukfiguresfound",
+      "english": "All Banuk Figures found",
+      "spanish": "Todas las figuras Banuk encontradas",
+      "hidden": true
+    },
+    {
+      "apiName": "allancientvesselsfound",
+      "english": "All Ancient Vessels found",
+      "spanish": "Todas las vasijas antiguas encontradas",
+      "hidden": true
+    },
+    {
+      "apiName": "gottheshieldweaveroutfit",
+      "english": "Got the Shield-Weaver outfit",
+      "spanish": "Atuendo de Tejeescudos conseguido",
+      "hidden": true
+    },
+    {
+      "apiName": "followedrost_steachings",
+      "english": "Followed Rost's teachings",
+      "spanish": "Seguiste las enseñanzas de Rost",
+      "hidden": true
+    },
+    {
+      "apiName": "defeatedthesawtooth",
+      "english": "Defeated the Sawtooth",
+      "spanish": "Dientes Serrados derrotado",
+      "hidden": true
+    },
+    {
+      "apiName": "triumphedintheproving",
+      "english": "Triumphed in the Proving",
+      "spanish": "Triunfo en la Prueba",
+      "hidden": true
+    },
+    {
+      "apiName": "foughtbackthecorruption",
+      "english": "Fought back the corruption",
+      "spanish": "Lucha contra la corrupción",
+      "hidden": true
+    },
+    {
+      "apiName": "learnedoftheancientpast",
+      "english": "Learned of the ancient past",
+      "spanish": "Aprendizaje del pasado remoto",
+      "hidden": true
+    },
+    {
+      "apiName": "crashedtheeclipsenetwork",
+      "english": "Crashed the Eclipse network",
+      "spanish": "Sabotaje de la red de los Eclipse",
+      "hidden": true
+    },
+    {
+      "apiName": "discoveredthetruth",
+      "english": "Discovered the truth",
+      "spanish": "Descubriendo la verdad",
+      "hidden": true
+    },
+    {
+      "apiName": "brokethesiegeofallmother",
+      "english": "Broke the siege of All-Mother",
+      "spanish": "Ruptura del asedio de la Madre",
+      "hidden": true
+    },
+    {
+      "apiName": "recoveredapowerfulweapon",
+      "english": "Recovered a powerful weapon",
+      "spanish": "Arma poderosa recuperada",
+      "hidden": true
+    },
+    {
+      "apiName": "allalliesjoined",
+      "english": "All allies joined",
+      "spanish": "Todos los aliados se han unido",
+      "hidden": true
+    },
+    {
+      "apiName": "endedthewarmachinethreat",
+      "english": "Ended the war machine threat",
+      "spanish": "Fin de la amenaza de las máquinas de guerra",
+      "hidden": true
+    },
+    {
+      "apiName": "victoriouswiththewarchief",
+      "english": "Victorious with the War-Chief",
+      "spanish": "Victoria junto a la cacique",
+      "hidden": true
+    },
+    {
+      "apiName": "savedmeridianfromitsfoe",
+      "english": "Saved Meridian from its foe",
+      "spanish": "Meridian a salvo de sus enemigos",
+      "hidden": true
+    },
+    {
+      "apiName": "aidedthedefectors",
+      "english": "Aided the defectors",
+      "spanish": "Ayudando a los desertores",
+      "hidden": true
+    },
+    {
+      "apiName": "huntedredmawwithtalanah",
+      "english": "Hunted Redmaw with Talanah",
+      "spanish": "Caza de Rojafauce con Talanah",
+      "hidden": true
+    },
+    {
+      "apiName": "newgame+completed",
+      "english": "New Game+ Completed",
+      "spanish": "Nueva partida+ completada",
+      "hidden": false
+    },
+    {
+      "apiName": "ultrahardcompleted",
+      "english": "Ultra Hard Completed",
+      "spanish": "Ultradifícil completada",
+      "hidden": false
+    },
+    {
+      "apiName": "tooktheshaman_spath",
+      "english": "Took the Shaman's Path",
+      "spanish": "Ir por la Senda del Chamán",
+      "hidden": true
+    },
+    {
+      "apiName": "wonthewerakchallenge",
+      "english": "Won the Werak Challenge",
+      "spanish": "Ganar el desafío del Werak",
+      "hidden": true
+    },
+    {
+      "apiName": "completedthesecondexpedition",
+      "english": "Completed the Second Expedition",
+      "spanish": "Segunda expedición completada",
+      "hidden": true
+    },
+    {
+      "apiName": "conqueredthemountain",
+      "english": "Conquered the Mountain",
+      "spanish": "Montaña conquistada",
+      "hidden": true
+    },
+    {
+      "apiName": "drainedtheflood",
+      "english": "Drained the Flood",
+      "spanish": "Secar la inundación",
+      "hidden": true
+    },
+    {
+      "apiName": "wonikrie_schallenge",
+      "english": "Won Ikrie's Challenge",
+      "spanish": "Ganar el desafío de Ikrie",
+      "hidden": true
+    },
+    {
+      "apiName": "fullyimprovedweapons",
+      "english": "Fully Improved Weapons",
+      "spanish": "Todas las armas mejoradas",
+      "hidden": true
+    },
+    {
+      "apiName": "allquestscompleted",
+      "english": "All Quests completed",
+      "spanish": "Todas las misiones completadas",
+      "hidden": false
+    },
+    {
+      "apiName": "allactivitiescompleted",
+      "english": "All Activities completed",
+      "spanish": "Todas las actividades completadas",
+      "hidden": false
+    },
+    {
+      "apiName": "firstspearmodification",
+      "english": "First Spear Modification",
+      "spanish": "Primera modificación de lanza",
+      "hidden": false
+    },
+    {
+      "apiName": "5dismountstrikes",
+      "english": "5 Dismount Strikes",
+      "spanish": "5 ataques al desmontar",
+      "hidden": false
+    },
+    {
+      "apiName": "5machinetypesrepaired",
+      "english": "5 Machine Types Repaired",
+      "spanish": "5 tipos de máquinas reparadas",
+      "hidden": false
+    },
+    {
+      "apiName": "killed15scorchers",
+      "english": "Killed 15 Scorchers",
+      "spanish": "15 Incineradores muertos",
+      "hidden": false
+    },
+    {
+      "apiName": "killed10frostclaws",
+      "english": "Killed 10 Frostclaws",
+      "spanish": "10 Garraheladas muertos",
+      "hidden": false
+    },
+    {
+      "apiName": "killed6fireclaws",
+      "english": "Killed 6 Fireclaws",
+      "spanish": "6 Garrardientes muertos",
+      "hidden": false
+    },
+    {
+      "apiName": "allcontroltowersdisabled",
+      "english": "All Control Towers disabled",
+      "spanish": "Todas las torres de control desactivadas",
+      "hidden": false
+    },
+    {
+      "apiName": "allpigmentsfound",
+      "english": "All Pigments found",
+      "spanish": "Todos los pigmentos encontrados",
+      "hidden": false
+    },
+    {
+      "apiName": "allanimalfigurinesfound",
+      "english": "All Animal Figurines found",
+      "spanish": "Todas las figuras animales encontradas",
+      "hidden": false
+    },
+    {
+      "apiName": "firstbluegleamtrade",
+      "english": "First Bluegleam Trade",
+      "spanish": "Comerciar con brilloazul",
+      "hidden": false
+    },
+    {
+      "apiName": "allfrozenwildsskills",
+      "english": "All Frozen Wilds Skills",
+      "spanish": "Todas las habilidades de The Frozen Wilds",
+      "hidden": false
+    },
+    {
+      "apiName": "reachedlevel60",
+      "english": "Reached Level 60",
+      "spanish": "Nivel 60 alcanzado",
+      "hidden": false
+    }
+  ]
+}

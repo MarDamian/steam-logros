@@ -14,7 +14,7 @@
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
     "test": "vitest run",
-    "guides:build": "tsx tools/build-wukong-pack.ts",
+    "guides:build": "tsx tools/build-wukong-pack.ts && tsx tools/build-horizon-packs.ts && tsx tools/build-gow2018-pack.ts",
     "guides:schema": "tsx tools/guides-schema.ts",
     "guides:check": "tsx tools/guides-check.ts",
     "deploy": "npm run build && wrangler deploy",

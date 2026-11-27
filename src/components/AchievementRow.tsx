@@ -41,8 +41,11 @@ interface Props {
 export function AchievementRow({ achievement, hasGuide, note, onNoteChange, onToggleDone }: Props) {
   const { t, formatDate, formatNumber } = useI18n();
   const tier = rarityTier(achievement.globalPercent);
-  const showHiddenHint = achievement.hidden && !achievement.unlocked && achievement.description === '';
   const guide = achievement.guide;
+  // Steam no manda la descripción de un oculto hasta desbloquearlo; si la guía la trae, se usa esa.
+  const steamHidesIt = achievement.description === '';
+  const guideDescription = steamHidesIt ? guide?.description : undefined;
+  const showHiddenHint = achievement.hidden && !achievement.unlocked && steamHidesIt && guideDescription === undefined;
   const notesId = `notas-${achievement.apiName}`;
 
   return (
@@ -59,7 +62,10 @@ export function AchievementRow({ achievement, hasGuide, note, onNoteChange, onTo
 
       <div className="ach__body">
         <p className="ach__name">{achievement.displayName}</p>
-        <p className="ach__desc">{showHiddenHint ? t('game.hiddenDesc') : achievement.description}</p>
+        <p className="ach__desc">
+          {guideDescription ?? (showHiddenHint ? t('game.hiddenDesc') : achievement.description)}
+        </p>
+        {guideDescription !== undefined ? <p className="faint">{t('game.hiddenFromGuide')}</p> : null}
 
         <div className="ach__tags">
           {hasGuide ? (

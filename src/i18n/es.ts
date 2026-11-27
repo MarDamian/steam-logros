@@ -104,6 +104,7 @@ export const es = {
   'game.sort.default': 'Orden de Steam',
   'game.hiddenLabel': 'Oculto',
   'game.hiddenDesc': 'Steam esconde la descripción de este logro hasta que lo consigas.',
+  'game.hiddenFromGuide': 'Steam oculta este logro: la descripción sale de la guía.',
   'game.unlockedOn': 'Desbloqueado el {date}',
   'game.unlockedNoDate': 'Desbloqueado (sin fecha)',
   'game.globalPercent': '{percent}% de los jugadores',

@@ -105,6 +105,7 @@ export const en: Dictionary = {
   'game.sort.default': 'Steam order',
   'game.hiddenLabel': 'Hidden',
   'game.hiddenDesc': 'Steam hides this achievement’s description until you earn it.',
+  'game.hiddenFromGuide': 'Steam hides this achievement: the description comes from the guide.',
   'game.unlockedOn': 'Unlocked on {date}',
   'game.unlockedNoDate': 'Unlocked (no date)',
   'game.globalPercent': '{percent}% of players',

@@ -1,0 +1,480 @@
+{
+  "note": "Lista de logros tal como la devuelve Steam (GetSchemaForGame), recortada: apiName, nombre en inglés y en español, y la marca de oculto. La usan los generadores de tools/ para validar el orden.",
+  "appid": 1151640,
+  "achievements": [
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_0",
+      "english": "All achievements obtained",
+      "spanish": "Todos los logros",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_1",
+      "english": "Stealth killed 10 machines",
+      "spanish": "Muerte sigilosa de 10 máquinas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_2",
+      "english": "3 Strikes From Above",
+      "spanish": "3 golpes desde el cielo",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_3",
+      "english": "Tore off 10 components",
+      "spanish": "Extracción de 10 componentes",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_4",
+      "english": "10 Vulnerable machine kills",
+      "spanish": "10 muertes de máq. vulnerables",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_5",
+      "english": "Tore off 5 heavy weapons",
+      "spanish": "Extracción de 5 armas pesadas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_6",
+      "english": "7 types of machine overridden",
+      "spanish": "7 tipos de máquinas saboteadas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_7",
+      "english": "Headshot 30 human enemies",
+      "spanish": "30 muertes humanas por disparos a la cabeza",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_8",
+      "english": "Downed 23 Grazer dummies",
+      "spanish": "23 muñecos de Pastadores abatidos",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_9",
+      "english": "First Modification",
+      "spanish": "Primera modificación",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_10",
+      "english": "All Acquisition machines killed",
+      "spanish": "Todas las máquinas de adquisición abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_11",
+      "english": "All Recon machines killed",
+      "spanish": "Todas las máquinas de reconocimiento abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_12",
+      "english": "All Combat machines killed",
+      "spanish": "Todas las máquinas de combate abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_13",
+      "english": "All Transport machines killed",
+      "spanish": "Todas las máquinas de transporte abatidas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_14",
+      "english": "Reached level 10",
+      "spanish": "Nivel 10 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_15",
+      "english": "Reached level 25",
+      "spanish": "Nivel 25 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_16",
+      "english": "Reached level 40",
+      "spanish": "Nivel 40 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_17",
+      "english": "Reached level 50",
+      "spanish": "Nivel 50 alcanzado",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_18",
+      "english": "All Skills learned",
+      "spanish": "Todas las habilidades aprendidas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_19",
+      "english": "First Tallneck Overridden",
+      "spanish": "Primer Cuellilargo saboteado",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_20",
+      "english": "First Bandit Camp cleared",
+      "spanish": "Primer campamento bandido despejado",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_21",
+      "english": "First Core Overridden",
+      "spanish": "Primer núcleo saboteado",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_22",
+      "english": "All Suns at one Ground",
+      "spanish": "Todos los Soles de un Terreno",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_23",
+      "english": "Blazing Suns at one Ground",
+      "spanish": "Todos los Soles Abrasadores de un Terreno",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_24",
+      "english": "First Corrupted Zone cleared",
+      "spanish": "Primera zona corrompida despejada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_25",
+      "english": "All Tallnecks Overridden",
+      "spanish": "Todos los Cuellilargos saboteados",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_26",
+      "english": "Cleared all the Bandit Camps",
+      "spanish": "Todos los campamentos bandidos despejados",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_27",
+      "english": "All Cores Overridden",
+      "spanish": "Todos los núcleos saboteados",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_28",
+      "english": "All Suns at all Grounds",
+      "spanish": "Todos los Soles de todos los Terrenos",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_29",
+      "english": "Blazing Suns at all Grounds",
+      "spanish": "Todos los Soles Abrasadores de todos los Terrenos",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_30",
+      "english": "All Corrupted Zones cleared",
+      "spanish": "Todas las zonas corrompidas despejadas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_3_31",
+      "english": "All machines catalogued",
+      "spanish": "Todas las máquinas catalogadas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_0",
+      "english": "First Vantage found",
+      "spanish": "Primer Observatorio encontrado",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_1",
+      "english": "First Metal Flower found",
+      "spanish": "Primera flor de metal encontrada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_2",
+      "english": "First Banuk Figure found",
+      "spanish": "Primera figura Banuk encontrada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_3",
+      "english": "First Ancient Vessel found",
+      "spanish": "Primera vasija antigua encontrada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_4",
+      "english": "All Vantages found",
+      "spanish": "Todos los Observatorios encontrados",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_5",
+      "english": "All Metal Flowers found",
+      "spanish": "Todas las flores de metal encontradas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_6",
+      "english": "All Banuk Figures found",
+      "spanish": "Todas las figuras Banuk encontradas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_7",
+      "english": "All Ancient Vessels found",
+      "spanish": "Todas las vasijas antiguas encontradas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_8",
+      "english": "Got the Shield-Weaver outfit",
+      "spanish": "Atuendo de Tejeescudos conseguido",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_9",
+      "english": "Followed Rost's teachings",
+      "spanish": "Seguiste las enseñanzas de Rost",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_10",
+      "english": "Defeated the Sawtooth",
+      "spanish": "Dientes Serrados derrotado",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_11",
+      "english": "Triumphed in the Proving",
+      "spanish": "Triunfo en la Prueba",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_12",
+      "english": "Fought back the corruption",
+      "spanish": "Lucha contra la corrupción",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_13",
+      "english": "Learned of the ancient past",
+      "spanish": "Aprendizaje del pasado remoto",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_14",
+      "english": "Crashed the Eclipse network",
+      "spanish": "Sabotaje de la red de los Eclipse",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_15",
+      "english": "Discovered the truth",
+      "spanish": "Descubriendo la verdad",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_16",
+      "english": "Broke the siege of All-Mother",
+      "spanish": "Ruptura del asedio de la Madre",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_17",
+      "english": "Recovered a powerful weapon",
+      "spanish": "Arma poderosa recuperada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_18",
+      "english": "All allies joined",
+      "spanish": "Todos los aliados se han unido",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_19",
+      "english": "Ended the war machine threat",
+      "spanish": "Fin de la amenaza de las máquinas de guerra",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_20",
+      "english": "Victorious with the War-Chief",
+      "spanish": "Victoria junto a la cacique",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_21",
+      "english": "Saved Meridian from its foe",
+      "spanish": "Meridian a salvo de sus enemigos",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_22",
+      "english": "Aided the defectors",
+      "spanish": "Ayudando a los desertores",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_23",
+      "english": "Hunted Redmaw with Talanah",
+      "spanish": "Caza de Rojafauce con Talanah",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_24",
+      "english": "New Game+ Completed",
+      "spanish": "Nueva partida+ completada",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_25",
+      "english": "Ultra Hard Completed",
+      "spanish": "Ultradifícil completada",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_26",
+      "english": "Took the Shaman's Path",
+      "spanish": "Ir por la Senda del Chamán",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_27",
+      "english": "Won the Werak Challenge",
+      "spanish": "Ganar el desafío del Werak",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_28",
+      "english": "Completed the Second Expedition",
+      "spanish": "Segunda expedición completada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_29",
+      "english": "Conquered the Mountain",
+      "spanish": "Montaña conquistada",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_30",
+      "english": "Drained the Flood",
+      "spanish": "Secar la inundación",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_4_31",
+      "english": "Won Ikrie's Challenge",
+      "spanish": "Ganar el desafío de Ikrie",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_0",
+      "english": "Fully Improved Weapons",
+      "spanish": "Todas las armas mejoradas",
+      "hidden": true
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_1",
+      "english": "All Quests completed",
+      "spanish": "Todas las misiones completadas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_2",
+      "english": "All Activities completed",
+      "spanish": "Todas las actividades completadas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_3",
+      "english": "First Spear Modification",
+      "spanish": "Primera modificación de lanza",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_4",
+      "english": "5 Dismount Strikes",
+      "spanish": "5 ataques al desmontar",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_5",
+      "english": "5 Machine Types Repaired",
+      "spanish": "5 tipos de máquinas reparadas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_6",
+      "english": "Killed 15 Scorchers",
+      "spanish": "15 Incineradores muertos",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_7",
+      "english": "Killed 10 Frostclaws",
+      "spanish": "10 Garraheladas muertos",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_8",
+      "english": "Killed 6 Fireclaws",
+      "spanish": "6 Garrardientes muertos",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_9",
+      "english": "All Control Towers disabled",
+      "spanish": "Todas las torres de control desactivadas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_10",
+      "english": "All Pigments found",
+      "spanish": "Todos los pigmentos encontrados",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_11",
+      "english": "All Animal Figurines found",
+      "spanish": "Todas las figuras animales encontradas",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_12",
+      "english": "First Bluegleam Trade",
+      "spanish": "Comerciar con brilloazul",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_13",
+      "english": "All Frozen Wilds Skills",
+      "spanish": "Todas las habilidades de The Frozen Wilds",
+      "hidden": false
+    },
+    {
+      "apiName": "NEW_ACHIEVEMENT_5_14",
+      "english": "Reached Level 60",
+      "spanish": "Nivel 60 alcanzado",
+      "hidden": false
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "note": "Lista de logros tal como la devuelve Steam (GetSchemaForGame), recortada: apiName, nombre en inglés y en español, y la marca de oculto. La usan los generadores de tools/ para validar el orden.",
+  "appid": 1593500,
+  "achievements": [
+    {
+      "apiName": "ACHIEVEMENT_ALL",
+      "english": "Father and Son",
+      "spanish": "Padre e hijo",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_1",
+      "english": "The Journey Begins",
+      "spanish": "Comienza el viaje",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_2",
+      "english": "A New Friend",
+      "spanish": "Una nueva amiga",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_3",
+      "english": "Feels Like Home",
+      "spanish": "Sensación hogareña",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_4",
+      "english": "Dragon Slayer",
+      "spanish": "Matadragones",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_5",
+      "english": "Troubling Consequences",
+      "spanish": "Consecuencias problemáticas",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_6",
+      "english": "Hello, Old Friend",
+      "spanish": "Hola, viejas amigas",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_7",
+      "english": "Promise Fulfilled",
+      "spanish": "Promesa cumplida",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_8",
+      "english": "Round 2",
+      "spanish": "Ronda 2",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_9",
+      "english": "Past Haunts",
+      "spanish": "Fantasmas del pasado",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_10",
+      "english": "Twilight Beckons",
+      "spanish": "Llamada del crepúsculo",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_11",
+      "english": "Last Wish",
+      "spanish": "Último deseo",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_12",
+      "english": "Beneath the Surface",
+      "spanish": "Bajo la superficie",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_13",
+      "english": "Death Happened Here",
+      "spanish": "Por aquí pasó la muerte",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_14",
+      "english": "Trilingual",
+      "spanish": "Trilingüe",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_15",
+      "english": "Dwarven Ingenuity",
+      "spanish": "Ingenio Enano",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_16",
+      "english": "Nice Moves",
+      "spanish": "Buenos movimientos",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_17",
+      "english": "Iðunn’s Orchard",
+      "spanish": "El huerto de Iðunn",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_18",
+      "english": "Quick Tempered",
+      "spanish": "Mal genio",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_19",
+      "english": "Best Dressed",
+      "spanish": "Mejor vestido",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_20",
+      "english": "Enchanted",
+      "spanish": "Encantado",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_21",
+      "english": "All Will Fall",
+      "spanish": "Todos caerán",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_22",
+      "english": "Dangerous Skies",
+      "spanish": "Cielos peligrosos",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_23",
+      "english": "Like Oil and Water",
+      "spanish": "Como agua y aceite",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_24",
+      "english": "Curator",
+      "spanish": "Anticuario",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_25",
+      "english": "Allfather Blinded",
+      "spanish": "Padre Supremo cegado",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_26",
+      "english": "The Best Moves",
+      "spanish": "Los mejores movimientos",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_27",
+      "english": "Worthy",
+      "spanish": "Digno",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_28",
+      "english": "Why Fight It?",
+      "spanish": "¿Cómo resistirse?",
+      "hidden": true
+    },
+    {
+      "apiName": "ACHIEVEMENT_29",
+      "english": "Path of the Zealot",
+      "spanish": "La senda del fanático",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_30",
+      "english": "Primordial",
+      "spanish": "Primordial",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_31",
+      "english": "Unfinished Business",
+      "spanish": "Asuntos pendientes",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_32",
+      "english": "Treasure Hunter",
+      "spanish": "Cazatesoros",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_33",
+      "english": "The Truth",
+      "spanish": "La verdad",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_34",
+      "english": "Fire and Brimstone",
+      "spanish": "Fuego y azufre",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_35",
+      "english": "Darkness and Fog",
+      "spanish": "Oscuridad y niebla",
+      "hidden": false
+    },
+    {
+      "apiName": "ACHIEVEMENT_36",
+      "english": "Chooser of the Slain",
+      "spanish": "Juicio de los caídos",
+      "hidden": false
+    }
+  ]
+}

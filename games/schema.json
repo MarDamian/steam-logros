@@ -112,6 +112,10 @@
             "maxLength": 64,
             "pattern": "^[a-z0-9][a-z0-9-]*$"
           },
+          "description": {
+            "type": "string",
+            "maxLength": 1000
+          },
           "how": {
             "type": "string",
             "maxLength": 2000

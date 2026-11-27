@@ -45,6 +45,11 @@ const entrySchema = z.object({
   type: z.enum(ACHIEVEMENT_TYPES),
   /** id de un capítulo declarado en `chapters`. */
   chapter: idSchema.optional(),
+  /**
+   * Qué pide el logro, para los ocultos: Steam no manda su descripción hasta
+   * desbloquearlo. Si Steam sí la manda, manda Steam y esto no se muestra.
+   */
+  description: z.string().max(1000).optional(),
   /** Cómo conseguirlo, con palabras propias. Nunca copiado de otra guía. */
   how: z.string().max(2000).optional(),
   /** Aviso corto y accionable: qué hay que hacer antes de avanzar. */

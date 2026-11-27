@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "appid": 1151640,
+  "game": "Horizon Zero Dawn Complete Edition",
+  "locale": "es",
+  "updatedAt": "2026-11-26",
+  "source": {
+    "name": "Requisitos de guías de la comunidad (Fextralife y Gamepressure), reescritos; nombres y porcentajes, de Steam",
+    "url": "https://steamcommunity.com/stats/1151640/achievements/"
+  },
+  "note": "Los 79 logros están clasificados, incluidos los 49 ocultos, que traen su descripción porque Steam no la manda hasta desbloquearlos. No hay nada perdible salvo los aliados de la misión final: el resto se puede hacer después de los créditos.",
+  "chapters": [
+    {
+      "id": "juego-base",
+      "order": 1,
+      "name": "Juego base"
+    },
+    {
+      "id": "frozen-wilds",
+      "order": 2,
+      "name": "The Frozen Wilds",
+      "note": "Se recomienda nivel 30 o más."
+    },
+    {
+      "id": "nueva-partida-plus",
+      "order": 3,
+      "name": "Nueva partida+"
+    }
+  ],
+  "achievements": {
+    "NEW_ACHIEVEMENT_3_0": {
+      "type": "ng+",
+      "how": "Conseguí los otros 78 logros, incluidos los de The Frozen Wilds y los dos de Nueva partida+.",
+      "warning": "Depende de «Todos los aliados se han unido», que hay que cerrar antes de la misión final, y de terminar una Nueva partida+ en Ultradifícil."
+    },
+    "NEW_ACHIEVEMENT_3_1": {
+      "type": "cualquier-momento",
+      "how": "Aprendé Golpe silencioso (rama Acechador) y matá a 10 máquinas sin que te detecten. Los Vigías del principio sirven."
+    },
+    "NEW_ACHIEVEMENT_3_2": {
+      "type": "cualquier-momento",
+      "how": "Aprendé Golpe desde el cielo (rama Acechador, después de Golpe silencioso) y matá a 3 enemigos saltándoles desde arriba."
+    },
+    "NEW_ACHIEVEMENT_3_3": {
+      "type": "cualquier-momento",
+      "how": "Arrancá 10 componentes de máquinas en combate. Las flechas desgarradoras lo hacen rápido."
+    },
+    "NEW_ACHIEVEMENT_3_4": {
+      "type": "cualquier-momento",
+      "how": "Matá a 10 máquinas débiles al fuego mientras arden, o débiles al hielo mientras están congeladas."
+    },
+    "NEW_ACHIEVEMENT_3_5": {
+      "type": "cualquier-momento",
+      "how": "Arrancá 5 armas pesadas (lanzadiscos, cañones, lanzallamas…). Los Atronadores y los Devastadores las llevan."
+    },
+    "NEW_ACHIEVEMENT_3_6": {
+      "type": "cualquier-momento",
+      "description": "Desbloquear y usar los sabotajes de 7 tipos de máquina distintos.",
+      "how": "Completá calderos para desbloquear sabotajes nuevos y sabotea 7 tipos distintos de máquina."
+    },
+    "NEW_ACHIEVEMENT_3_7": {
+      "type": "cualquier-momento",
+      "how": "Matá a 30 humanos de un disparo a la cabeza. Los campamentos bandidos son el mejor lugar."
+    },
+    "NEW_ACHIEVEMENT_3_8": {
+      "type": "cualquier-momento",
+      "how": "Tirá los 23 muñecos de Pastador de la región Nora: 7 en la casa de Rost, 2 en cada asentamiento y campamento Nora grande (Vigía de la Madre, Cuna de la Madre, Corazón de la Madre, Ascenso de la Madre, coto de caza Nora, Corona de la Madre, Reunión de Cazadores) y 1 en Devil’s Thirst y en Two Teeth."
+    },
+    "NEW_ACHIEVEMENT_3_9": {
+      "type": "cualquier-momento",
+      "how": "Poné cualquier bobina en un arma o cualquier tejido en un atuendo desde el menú de fabricación."
+    },
+    "NEW_ACHIEVEMENT_3_10": {
+      "type": "cualquier-momento",
+      "description": "Matar al menos una máquina de cada tipo de la clase Adquisición.",
+      "how": "Matá al menos una máquina de cada tipo de la clase Adquisición. El cuaderno muestra la clase de cada máquina."
+    },
+    "NEW_ACHIEVEMENT_3_11": {
+      "type": "cualquier-momento",
+      "description": "Matar al menos una máquina de cada tipo de la clase Reconocimiento.",
+      "how": "Matá al menos una máquina de cada tipo de la clase Reconocimiento."
+    },
+    "NEW_ACHIEVEMENT_3_12": {
+      "type": "cualquier-momento",
+      "description": "Matar al menos una máquina de cada tipo de la clase Combate.",
+      "how": "Matá al menos una máquina de cada tipo de la clase Combate. Las más duras (Atronador, Garras Abrasadoras, Diente Serrado) suelen ser las que faltan."
+    },
+    "NEW_ACHIEVEMENT_3_13": {
+      "type": "cualquier-momento",
+      "description": "Matar al menos una máquina de cada tipo de la clase Transporte.",
+      "how": "Matá al menos una máquina de cada tipo de la clase Transporte."
+    },
+    "NEW_ACHIEVEMENT_3_14": {
+      "type": "cualquier-momento",
+      "how": "Llegá al nivel 10. Sale solo jugando."
+    },
+    "NEW_ACHIEVEMENT_3_15": {
+      "type": "cualquier-momento",
+      "how": "Llegá al nivel 25."
+    },
+    "NEW_ACHIEVEMENT_3_16": {
+      "type": "cualquier-momento",
+      "how": "Llegá al nivel 40."
+    },
+    "NEW_ACHIEVEMENT_3_17": {
+      "type": "cualquier-momento",
+      "how": "Llegá al nivel 50, el tope del juego base. Haciendo las misiones secundarias llega sin farmear."
+    },
+    "NEW_ACHIEVEMENT_3_18": {
+      "type": "cualquier-momento",
+      "how": "Aprendé las 36 habilidades del juego base (Acechador, Valiente y Recolector). Los puntos salen de los niveles y de algunas misiones."
+    },
+    "NEW_ACHIEVEMENT_3_19": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Trepar un Cuellilargo y acceder a su información.",
+      "how": "Trepá el primer Cuellilargo y accedé a sus datos. La historia te lleva a uno."
+    },
+    "NEW_ACHIEVEMENT_3_20": {
+      "type": "cualquier-momento",
+      "description": "Recuperar un asentamiento de manos de un clan bandido.",
+      "how": "Recuperá cualquier campamento bandido."
+    },
+    "NEW_ACHIEVEMENT_3_21": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Llegar al núcleo de un caldero y acceder a su información.",
+      "how": "Llegá al núcleo de un caldero y sabotealo. El primero (Sigma) lo pide la historia."
+    },
+    "NEW_ACHIEVEMENT_3_22": {
+      "type": "cualquier-momento",
+      "description": "Conseguir al menos la marca de medio sol en las tres pruebas de un coto de caza.",
+      "how": "Sacá al menos medio sol en las tres pruebas de un mismo coto de caza."
+    },
+    "NEW_ACHIEVEMENT_3_23": {
+      "type": "cualquier-momento",
+      "description": "Conseguir la marca de sol abrasador en las tres pruebas de un coto de caza.",
+      "how": "Sacá sol abrasador en las tres pruebas de un mismo coto de caza."
+    },
+    "NEW_ACHIEVEMENT_3_24": {
+      "type": "cualquier-momento",
+      "description": "Matar a todas las máquinas corrompidas de una zona corrompida.",
+      "how": "Matá todas las máquinas corrompidas de una zona corrompida."
+    },
+    "NEW_ACHIEVEMENT_3_25": {
+      "type": "cualquier-momento",
+      "description": "Trepar todos los Cuellilargos y acceder a su información.",
+      "how": "Trepá los 5 Cuellilargos del juego base. Los más lejanos tienen enemigos de nivel alto alrededor."
+    },
+    "NEW_ACHIEVEMENT_3_26": {
+      "type": "cualquier-momento",
+      "description": "Recuperar todos los asentamientos de manos de los clanes bandidos.",
+      "how": "Recuperá los 6 campamentos bandidos del juego base."
+    },
+    "NEW_ACHIEVEMENT_3_27": {
+      "type": "cualquier-momento",
+      "description": "Llegar al núcleo de todos los calderos y acceder a su información.",
+      "how": "Completá los 4 calderos: Sigma, Rho, Zeta y Xi."
+    },
+    "NEW_ACHIEVEMENT_3_28": {
+      "type": "cualquier-momento",
+      "description": "Conseguir al menos la marca de medio sol en todas las pruebas de todos los cotos de caza.",
+      "how": "Sacá al menos medio sol en las 15 pruebas de los 5 cotos de caza."
+    },
+    "NEW_ACHIEVEMENT_3_29": {
+      "type": "cualquier-momento",
+      "description": "Conseguir la marca de sol abrasador en todas las pruebas de todos los cotos de caza.",
+      "how": "Sacá sol abrasador en las 15 pruebas de los 5 cotos de caza. La prueba de control del Devastador necesita su sabotaje, que sale del caldero Rho."
+    },
+    "NEW_ACHIEVEMENT_3_30": {
+      "type": "cualquier-momento",
+      "description": "Matar a todas las máquinas corrompidas de todas las zonas corrompidas.",
+      "how": "Limpiá las 11 zonas corrompidas del mapa."
+    },
+    "NEW_ACHIEVEMENT_3_31": {
+      "type": "cualquier-momento",
+      "description": "Encontrar y escanear con el Foco todos los tipos de máquina.",
+      "how": "Escaneá con el Foco los 26 tipos de máquina del juego base."
+    },
+    "NEW_ACHIEVEMENT_4_0": {
+      "type": "cualquier-momento",
+      "description": "Encontrar un observatorio y acceder a sus datos.",
+      "how": "Encontrá y activá cualquier observatorio."
+    },
+    "NEW_ACHIEVEMENT_4_1": {
+      "type": "cualquier-momento",
+      "description": "Descubrir una extraña flor de metal.",
+      "how": "Encontrá cualquier flor de metal."
+    },
+    "NEW_ACHIEVEMENT_4_2": {
+      "type": "cualquier-momento",
+      "description": "Encontrar una figura de madera que dejó un viajero Banuk.",
+      "how": "Encontrá cualquier figura Banuk."
+    },
+    "NEW_ACHIEVEMENT_4_3": {
+      "type": "cualquier-momento",
+      "description": "Encontrar una vasija que usaban los Antiguos.",
+      "how": "Encontrá cualquier vasija antigua."
+    },
+    "NEW_ACHIEVEMENT_4_4": {
+      "type": "cualquier-momento",
+      "description": "Encontrar y acceder a todos los observatorios.",
+      "how": "Encontrá los 12 observatorios. Los mercaderes venden un mapa que los marca."
+    },
+    "NEW_ACHIEVEMENT_4_5": {
+      "type": "cualquier-momento",
+      "description": "Encontrar todas las flores de metal.",
+      "how": "Encontrá las 30 flores de metal. Los mercaderes venden un mapa que las marca."
+    },
+    "NEW_ACHIEVEMENT_4_6": {
+      "type": "cualquier-momento",
+      "description": "Encontrar todas las figuras de Arnak.",
+      "how": "Encontrá las 6 figuras Banuk de Arnak. Los mercaderes venden un mapa que las marca."
+    },
+    "NEW_ACHIEVEMENT_4_7": {
+      "type": "cualquier-momento",
+      "description": "Encontrar todas las vasijas antiguas.",
+      "how": "Encontrá las 12 vasijas antiguas. Los mercaderes venden un mapa que las marca."
+    },
+    "NEW_ACHIEVEMENT_4_8": {
+      "type": "cualquier-momento",
+      "description": "Recuperar una tecnología antigua y ponerla en uso.",
+      "how": "Juntá las 5 células de energía y llevalas a la Armería Antigua. Están en las Ruinas del principio, en la Madre (un conducto de ventilación), en Maker’s End (piso 12), en el Grave-Hoard (piso 3, con los anillos) y en GAIA Prime (piso 3, cuarto escondido antes de bajar en rapel).",
+      "warning": "La de la Madre se agarra durante esa misión o antes de la misión final. Las otras cuatro se pueden buscar después en exploración libre."
+    },
+    "NEW_ACHIEVEMENT_4_9": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Aprender a cazar y a pelear junto a Rost.",
+      "how": "Historia: sale en el prólogo, cazando con Rost."
+    },
+    "NEW_ACHIEVEMENT_4_10": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Vencer al Diente Serrado que amenazaba a los Nora.",
+      "how": "Historia: vencé al Diente Serrado que te encarga Rost antes de la Prueba."
+    },
+    "NEW_ACHIEVEMENT_4_11": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Superar la adversidad y quedar en primer lugar en la Prueba.",
+      "how": "Historia: ganá la Prueba."
+    },
+    "NEW_ACHIEVEMENT_4_12": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Destruir la corrupción dentro del valle de los Nora.",
+      "how": "Historia: destruí la corrupción dentro del valle Nora."
+    },
+    "NEW_ACHIEVEMENT_4_13": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Conocer el pasado remoto en Maker’s End.",
+      "how": "Historia: misión de Maker’s End."
+    },
+    "NEW_ACHIEVEMENT_4_14": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Infiltrarse en el campamento de batalla de los Eclipse y tirar su red.",
+      "how": "Historia: infiltrate en el campamento de batalla de los Eclipse y tirá su red."
+    },
+    "NEW_ACHIEVEMENT_4_15": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Descubrir la verdad de Zero Dawn.",
+      "how": "Historia: descubrí la verdad sobre Zero Dawn."
+    },
+    "NEW_ACHIEVEMENT_4_16": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Vencer a los invasores y entrar en la montaña sagrada.",
+      "how": "Historia: rompé el asedio a la montaña de la Madre y entrá.",
+      "warning": "Agarrá ahí la célula de energía del conducto de ventilación (para el atuendo de Tejeescudos)."
+    },
+    "NEW_ACHIEVEMENT_4_17": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Explorar la Montaña Caída y recuperar un arma poderosa.",
+      "how": "Historia: explorá la Montaña Caída y recuperá el arma."
+    },
+    "NEW_ACHIEVEMENT_4_18": {
+      "type": "perdible",
+      "chapter": "juego-base",
+      "description": "Lograr, con lo que hizo Aloy, que todos los aliados opcionales se sumen a la defensa.",
+      "how": "Que se sumen los 13 aliados a la defensa final. Antes de empezar «The Looming Shadow» terminá estas secundarias (nombres en inglés): A Moment’s Peace, A Daughter’s Vengeance, Sun and Shadow, Honor the Fallen, Sunstone Rock, Traitor’s Bounty, Queen’s Gambit, Hunting for the Lodge, Hunter’s Blind, Deadliest Game y Redmaw. Después hablá con todos en la Espira y dormí.",
+      "warning": "Hay que hacerlo antes de la misión final. Las decisiones de diálogo y matar o no a Nil no cuentan. Guardá una partida antes de la misión final por las dudas.",
+      "pointOfNoReturn": "mision-final"
+    },
+    "NEW_ACHIEVEMENT_4_19": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Terminar con la amenaza de las antiguas máquinas de guerra.",
+      "how": "Historia: terminá la misión final."
+    },
+    "NEW_ACHIEVEMENT_4_20": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Encontrar a la cacique de guerra Nora y vencer a los asesinos en el Anillo de Metal.",
+      "how": "Historia: encontrá a la cacique de guerra Nora y vencé a los asesinos en el Anillo de Metal."
+    },
+    "NEW_ACHIEVEMENT_4_21": {
+      "type": "historia",
+      "chapter": "juego-base",
+      "description": "Ayudar a Erend a averiguar qué le pasó a Ersa y frustrar un complot contra Meridian.",
+      "how": "Historia: investigá con Erend qué le pasó a Ersa y frená el complot contra Meridian."
+    },
+    "NEW_ACHIEVEMENT_4_22": {
+      "type": "cualquier-momento",
+      "description": "Ayudar a escapar de los Carja Sombríos a Uthid y al rey niño Itamen.",
+      "how": "Secundarias: terminá «Traitor’s Bounty» (aparece durante la historia) y después «Queen’s Gambit».",
+      "warning": "Las dos cuentan para «Todos los aliados se han unido»: hacelas antes de la misión final."
+    },
+    "NEW_ACHIEVEMENT_4_23": {
+      "type": "cualquier-momento",
+      "description": "Subir de rango en el Refugio de Cazadores y ayudar a Talanah a vencer a Rojafauce.",
+      "how": "Secundarias del Refugio de Cazadores en orden: Hunting for the Lodge, Hunter’s Blind, Deadliest Game y Redmaw. Después hablá con Talanah en el Refugio.",
+      "warning": "Cuentan para «Todos los aliados se han unido»: hacelas antes de la misión final."
+    },
+    "NEW_ACHIEVEMENT_4_24": {
+      "type": "ng+",
+      "chapter": "nueva-partida-plus",
+      "how": "Terminá una Nueva partida+ en cualquier dificultad. Si la hacés en Ultradifícil, salen este y el siguiente juntos."
+    },
+    "NEW_ACHIEVEMENT_4_25": {
+      "type": "ng+",
+      "chapter": "nueva-partida-plus",
+      "how": "Terminá una Nueva partida+ en Ultradifícil. El atuendo de Tejeescudos pasa a la Nueva partida+ y ayuda mucho.",
+      "warning": "Elegí Ultradifícil al empezar la Nueva partida+ y no bajes la dificultad en toda la partida."
+    },
+    "NEW_ACHIEVEMENT_4_26": {
+      "type": "historia",
+      "chapter": "frozen-wilds",
+      "description": "Sobrevivir a la Senda del Chamán y encontrar el refugio de Ourea.",
+      "how": "Historia de The Frozen Wilds: misión «The Shaman’s Path». Se recomienda llegar con nivel 30 o más."
+    },
+    "NEW_ACHIEVEMENT_4_27": {
+      "type": "historia",
+      "chapter": "frozen-wilds",
+      "description": "Desafiar a Aratak en las Figuras de Escarcha y ganar.",
+      "how": "Historia de The Frozen Wilds: misión «For the Werak»."
+    },
+    "NEW_ACHIEVEMENT_4_28": {
+      "type": "historia",
+      "chapter": "frozen-wilds",
+      "description": "Asaltar con éxito Thunder’s Drum.",
+      "how": "Historia de The Frozen Wilds: misión «Firebreak»."
+    },
+    "NEW_ACHIEVEMENT_4_29": {
+      "type": "historia",
+      "chapter": "frozen-wilds",
+      "description": "Expulsar a la amenaza de dentro de la montaña.",
+      "how": "Historia de The Frozen Wilds: misión final, «The Forge of Winter»."
+    },
+    "NEW_ACHIEVEMENT_4_30": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "description": "Vaciar por completo el agua que inundaba Greycatch.",
+      "how": "Secundaria «Waterlogged»: aceptala de Laulai y vaciá toda el agua de Greycatch."
+    },
+    "NEW_ACHIEVEMENT_4_31": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "description": "Volver a encontrarse con Ikrie en el coto de caza de Snowchants y quedar primera en su desafío.",
+      "how": "Secundaria «Ikrie’s Challenge», que se abre al terminar «The Survivor». Encontrá a Ikrie en el coto de caza de Snowchants y quedá primera: oleadas de máquinas con munición limitada. Se puede reintentar y bajar la dificultad."
+    },
+    "NEW_ACHIEVEMENT_5_0": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "description": "Conseguir de Varga las versiones mejoradas de tres armas.",
+      "how": "Conseguí las versiones mejoradas de las tres armas de Varga (en Longnotch) con sus recados «Geared Up»: Forjafuego (recuperando el campamento bandido de Stone Yield), Riel de hielo (con «For the Werak») y Lanzatormentas (con «The Shaman’s Path»). Cada mejora pide piezas de máquinas."
+    },
+    "NEW_ACHIEVEMENT_5_1": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Terminá todas las misiones y recados de The Frozen Wilds: la historia más A Secret Shared, Frontier Justice, los tres Geared Up, Ikrie’s Challenge, Out of the Forge, The Claws Beneath, The Hunters Three, The Survivor y Waterlogged."
+    },
+    "NEW_ACHIEVEMENT_5_2": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "En el Tajo: trepá su Cuellilargo, recuperá su campamento bandido y completá las tres pruebas de su coto de caza."
+    },
+    "NEW_ACHIEVEMENT_5_3": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Ponele cualquier mejora a la lanza (la de The Frozen Wilds se mejora con piezas de máquina en los mercaderes del Tajo)."
+    },
+    "NEW_ACHIEVEMENT_5_4": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Aprendé Ataque al desmontar (rama Viajero) y matá a 5 enemigos bajándote de una montura. Funciona mejor con humanos y máquinas chicas."
+    },
+    "NEW_ACHIEVEMENT_5_5": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Aprendé Reparamáquinas o Reparamonturas (rama Viajero) y usalo en 5 tipos distintos de máquina saboteada. Repetir la misma no suma."
+    },
+    "NEW_ACHIEVEMENT_5_6": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Matá a 15 Incineradores. Son débiles al hielo."
+    },
+    "NEW_ACHIEVEMENT_5_7": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Matá a 10 Garraheladas. Son débiles al fuego."
+    },
+    "NEW_ACHIEVEMENT_5_8": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Matá a 6 Garrardientes. Son débiles al hielo; las primeras salen con la historia de la expansión."
+    },
+    "NEW_ACHIEVEMENT_5_9": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Sabotea o destruí todas las torres de control del Tajo: son las que curan y protegen a las máquinas de alrededor."
+    },
+    "NEW_ACHIEVEMENT_5_10": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Encontrá los 9 pigmentos del Tajo. Los mercaderes del Tajo venden un mapa."
+    },
+    "NEW_ACHIEVEMENT_5_11": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Encontrá las 6 figuras animales del Tajo. Los mercaderes del Tajo venden un mapa."
+    },
+    "NEW_ACHIEVEMENT_5_12": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Juntá 12 brilloazul y cambialos por un arma o atuendo especial en un mercader de la expansión."
+    },
+    "NEW_ACHIEVEMENT_5_13": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Aprendé las 8 habilidades nuevas de la rama Viajero."
+    },
+    "NEW_ACHIEVEMENT_5_14": {
+      "type": "cualquier-momento",
+      "chapter": "frozen-wilds",
+      "how": "Llegá al nivel 60: la expansión sube el tope de 50 a 60. Si falta poco, repetir pruebas de los cotos de caza da experiencia."
+    }
+  },
+  "pointsOfNoReturn": [
+    {
+      "id": "mision-final",
+      "chapter": "juego-base",
+      "title": "Empezar la misión final («The Looming Shadow»)",
+      "description": "Los aliados de la defensa salen de once misiones secundarias. Terminalas, empezá la misión final, hablá con todos en la Espira y dormí. Guardá una partida aparte antes de empezarla.",
+      "locks": [
+        "NEW_ACHIEVEMENT_4_18",
+        "NEW_ACHIEVEMENT_3_0"
+      ]
+    }
+  ]
+}

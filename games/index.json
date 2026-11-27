@@ -1,12 +1,36 @@
 {
   "guides": [
     {
+      "appid": 1151640,
+      "game": "Horizon Zero Dawn Complete Edition",
+      "locale": "es",
+      "updatedAt": "2026-11-26",
+      "classified": 79,
+      "total": 79
+    },
+    {
+      "appid": 1593500,
+      "game": "God of War",
+      "locale": "es",
+      "updatedAt": "2026-11-26",
+      "classified": 37,
+      "total": 37
+    },
+    {
       "appid": 2358720,
       "game": "Black Myth: Wukong",
       "locale": "es",
       "updatedAt": "2026-10-20",
       "classified": 81,
       "total": 81
+    },
+    {
+      "appid": 2561580,
+      "game": "Horizon Zero Dawn Remastered",
+      "locale": "es",
+      "updatedAt": "2026-11-26",
+      "classified": 79,
+      "total": 79
     }
   ]
 }
