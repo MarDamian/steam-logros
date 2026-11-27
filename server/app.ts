@@ -134,7 +134,7 @@ export function createApp() {
     const input = c.req.query('input') ?? '';
     const parsed = parseProfileInput(input);
     if (parsed.kind === 'invalid') {
-      throw new ApiError('BAD_REQUEST', 'Pegá un SteamID64 de 17 dígitos o una URL de perfil de Steam.');
+      throw new ApiError('BAD_REQUEST', 'Pega un SteamID64 de 17 dígitos o una URL de perfil de Steam.');
     }
     if (parsed.kind === 'steamid64') return c.json({ steamid: parsed.value });
 

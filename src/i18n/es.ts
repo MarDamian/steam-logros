@@ -14,18 +14,18 @@ export const es = {
   'nav.theme.system': 'Sistema',
   'nav.language': 'Idioma',
 
-  'home.heading': 'Mirá tus logros de Steam',
+  'home.heading': 'Mira tus logros de Steam',
   'home.intro':
-    'Pegá tu SteamID64 o la URL de tu perfil y te muestro tu biblioteca, el progreso de cada juego y qué tan raro es cada logro.',
+    'Pega tu SteamID64 o la URL de tu perfil y te muestro tu biblioteca, el progreso de cada juego y qué tan raro es cada logro.',
   'home.inputLabel': 'SteamID64 o URL del perfil',
   'home.inputPlaceholder': '76561197960435530 o steamcommunity.com/id/tunombre',
   'home.inputHint': 'Acepto los 17 dígitos del SteamID64, una URL /profiles/… o una URL personalizada /id/….',
   'home.submit': 'Ver mis logros',
   'home.loginSteam': 'Entrar con Steam',
   'home.loginOnlyIdentifies':
-    'Entrar con Steam solo sirve para saber quién sos. Valve no nos da tu contraseña ni ningún permiso sobre tu cuenta, y la verificación se hace siempre en el servidor.',
+    'Entrar con Steam solo sirve para saber quién eres. Valve no nos da tu contraseña ni ningún permiso sobre tu cuenta, y la verificación se hace siempre en el servidor.',
   'home.loginDisabled':
-    'Este servidor no tiene configurado el login (hacen falta SESSION_SECRET y PUBLIC_BASE_URL). Igual podés pegar tu SteamID.',
+    'Este servidor no tiene configurado el login (hacen falta SESSION_SECRET y PUBLIC_BASE_URL). De todos modos, puedes pegar tu SteamID.',
   'home.loginError': 'No se pudo completar el login con Steam.',
   'home.loginErrorReason': 'Motivo técnico: {motivo}',
   'home.sessionActive': 'Ya entraste como {nombre}.',
@@ -40,25 +40,25 @@ export const es = {
     'Steam solo comparte tus logros si tu perfil y "Detalles del juego" están en público. Si ves un aviso de perfil privado, ahí te explico dónde cambiarlo.',
   'home.mockTitle': 'Este servidor está en modo ejemplo',
   'home.mockBody':
-    'No hay STEAM_API_KEY configurada, así que los datos que ves son fixtures locales. Configurá la clave para consultar perfiles reales.',
+    'No hay STEAM_API_KEY configurada, así que los datos que ves son fixtures locales. Configura la clave para consultar perfiles reales.',
 
   'errors.BAD_REQUEST': 'Lo que escribiste no parece un perfil de Steam.',
   'errors.PRIVATE_PROFILE': 'Este perfil no comparte sus logros.',
   'errors.PROFILE_NOT_FOUND': 'No encontré ningún perfil con ese dato.',
   'errors.NO_STATS': 'Este juego no tiene logros en Steam.',
   'errors.NO_API_KEY': 'El servidor no tiene configurada la clave de Steam.',
-  'errors.RATE_LIMITED': 'Demasiadas consultas seguidas. Probá de nuevo en un minuto.',
+  'errors.RATE_LIMITED': 'Demasiadas consultas seguidas. Prueba de nuevo en un minuto.',
   'errors.STEAM_UNAVAILABLE': 'Steam no respondió. Puede ser algo pasajero.',
   'errors.INTERNAL': 'Algo se rompió de nuestro lado.',
   'errors.network': 'No se pudo contactar con el servidor.',
   'errors.retry': 'Reintentar',
 
   'private.title': 'Cómo poner los logros en público',
-  'private.step1': 'Abrí tu perfil en Steam y entrá en "Editar perfil".',
-  'private.step2': 'Andá a "Configuración de privacidad".',
-  'private.step3': 'Poné "Mi perfil" en Público.',
-  'private.step4': 'Poné "Detalles del juego" en Público: sin eso Steam no entrega los logros.',
-  'private.step5': 'Guardá y volvé a cargar esta página.',
+  'private.step1': 'Abre tu perfil en Steam y entra en "Editar perfil".',
+  'private.step2': 'Ve a "Configuración de privacidad".',
+  'private.step3': 'Pon "Mi perfil" en Público.',
+  'private.step4': 'Pon "Detalles del juego" en Público: sin eso Steam no entrega los logros.',
+  'private.step5': 'Guarda y vuelve a cargar esta página.',
 
   'library.heading': 'Biblioteca',
   'library.searchLabel': 'Buscar juego',
@@ -136,9 +136,9 @@ export const es = {
 
   'noReturn.title': 'Cuidado: puntos de no retorno',
   'noReturn.intro':
-    'Si avanzás más allá de estos puntos, los logros que figuran abajo quedan fuera de alcance en esta partida.',
+    'Si avanzas más allá de estos puntos, los logros que figuran abajo quedan fuera de alcance en esta partida.',
   'noReturn.missing': 'Te faltan {cantidad} de aquí',
-  'noReturn.none': 'Por ahora no tenés ningún punto de no retorno con logros pendientes.',
+  'noReturn.none': 'Por ahora no tienes ningún punto de no retorno con logros pendientes.',
 
   'notes.summary': 'Mi nota',
   'notes.label': 'Nota para este logro',

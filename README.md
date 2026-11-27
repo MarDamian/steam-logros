@@ -1,7 +1,7 @@
 # Logros Steam
 
-Rastreador de logros de Steam, multi-juego y en español. Entrás con Steam o
-pegás tu SteamID, ves tu biblioteca, abrís un juego y tenés todos sus logros con
+Rastreador de logros de Steam, multi-juego y en español. Entras con Steam o
+pegas tu SteamID, ves tu biblioteca, abres un juego y tienes todos sus logros con
 la fecha de desbloqueo, el porcentaje global de jugadores que los tiene y su
 nivel de rareza. Se instala en el celular como app.
 
@@ -30,44 +30,44 @@ nivel de rareza. Se instala en el celular como app.
 
 ## Despliegue en 5 minutos
 
-### 1. Sacá la clave de Steam (1 minuto)
+### 1. Saca la clave de Steam (1 minuto)
 
-Entrá a [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey)
-con tu cuenta de Steam. Pide un **dominio**: poné el dominio donde va a vivir la
+Entra a [steamcommunity.com/dev/apikey](https://steamcommunity.com/dev/apikey)
+con tu cuenta de Steam. Pide un **dominio**: pon el dominio donde va a vivir la
 app (`mis-logros.pages.dev`, `mis-logros.vercel.app`, el tuyo…). El dominio es
 solo informativo para Valve; la clave funciona igual desde cualquier lado.
 
-Copiá la clave. **No la pegues en ningún archivo del repo**: solo va como
+Copia la clave. **No la pegues en ningún archivo del repo**: solo va como
 variable de entorno del servidor.
 
-### 2. Generá el secreto de sesión (10 segundos)
+### 2. Genera el secreto de sesión (10 segundos)
 
 ```bash
 openssl rand -hex 32
 ```
 
-### 3. Apretá el botón
+### 3. Aprieta el botón
 
 Con el botón de **Deploy to Cloudflare**: te clona el repo y te pide los tres
 valores. No hace falta crear ningún recurso: la caché de las respuestas de Steam
 arranca en memoria.
 
-Si después querés que la caché sobreviva entre peticiones (menos llamadas a
-Steam y un límite por IP que no se reinicia), agregale un KV desde el panel —
+Si después quieres que la caché sobreviva entre peticiones (menos llamadas a
+Steam y un límite por IP que no se reinicia), agrégale un KV desde el panel —
 **Settings → Bindings → Add → KV namespace**, con el nombre de binding `CACHE`.
 No hay que tocar código: el servidor detecta el binding en tiempo de ejecución.
 
 Con el de **Vercel**: igual, te pide los tres valores en el formulario.
 
 En los dos casos, `PUBLIC_BASE_URL` tiene que ser la URL final **sin barra al
-final** (`https://mis-logros.pages.dev`). Si todavía no sabés cuál va a ser,
-desplegá, mirá la URL que te dio la plataforma y corregí la variable: es un
+final** (`https://mis-logros.pages.dev`). Si todavía no sabes cuál va a ser,
+despliega, mira la URL que te dio la plataforma y corrige la variable: es un
 cambio de un minuto, pero hay que hacerlo o el login de Steam falla a propósito.
 
-### 4. Poné tu perfil de Steam en público
+### 4. Pon tu perfil de Steam en público
 
 Steam solo entrega logros de perfiles públicos. En Steam:
-**Editar perfil → Configuración de privacidad**, y poné en **Público**:
+**Editar perfil → Configuración de privacidad**, y pon en **Público**:
 
 - **Mi perfil**
 - **Detalles del juego** ← sin esto no hay logros, aunque el perfil sea público
@@ -98,7 +98,7 @@ npm run dev          # frontend en :5173, API en :8787
 ```
 
 Así, sin tocar nada más, arranca en modo fixtures: datos locales de ejemplo con
-los 81 logros reales de Black Myth: Wukong. Para datos reales, poné tu clave en
+los 81 logros reales de Black Myth: Wukong. Para datos reales, pon tu clave en
 `.env` y `STEAM_MOCK=0`.
 
 ```bash
@@ -128,7 +128,7 @@ Qué hace el servidor con la respuesta de Steam, en este orden:
 4. Exige que la firma cubra `claimed_id`, `identity`, `return_to`,
    `response_nonce` y `op_endpoint`.
 5. Rechaza nonces de más de 10 minutos y nonces ya usados.
-6. Y recién entonces le pregunta a Steam con `check_authentication`. Sin un
+6. Y solo entonces le pregunta a Steam con `check_authentication`. Sin un
    `is_valid:true` no hay sesión.
 
 La sesión es una cookie `httpOnly`, `SameSite=Lax`, `Secure` en https, firmada

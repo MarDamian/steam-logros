@@ -41,7 +41,7 @@ describe('paquete de Black Myth: Wukong', () => {
   it('reparte los tipos como los reparte la guía de la comunidad', () => {
     const cuenta = (tipo: string) => Object.values(pack.achievements).filter((e) => e.type === tipo).length;
     // Los dos logros que la guía marca como PERDIBLE/NG+ quedan como perdibles:
-    // es el aviso que cambia cómo jugás, y el NG+ se explica en el texto.
+    // es el aviso que cambia cómo juegas, y el NG+ se explica en el texto.
     expect({
       historia: cuenta('historia'),
       perdible: cuenta('perdible'),

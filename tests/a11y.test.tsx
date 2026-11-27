@@ -10,7 +10,7 @@ import { renderApp } from './helpers/render';
  * Revisión automática de accesibilidad sobre las tres vistas.
  *
  * jsdom no pinta nada, así que las reglas que necesitan geometría o color real
- * (contraste, tamaño del objetivo táctil) no se pueden evaluar acá: el
+ * (contraste, tamaño del objetivo táctil) no se pueden evaluar aquí: el
  * contraste se verifica aparte, por número, en tests/contraste.test.ts.
  */
 const REGLAS_SIN_RENDER = ['color-contrast', 'target-size'];
@@ -39,7 +39,7 @@ describe('accesibilidad', () => {
   it('la pantalla de inicio no tiene violaciones', async () => {
     useLocalServer({ login: true });
     renderApp('/');
-    await screen.findByRole('heading', { name: /Mirá tus logros/i });
+    await screen.findByRole('heading', { name: /Mira tus logros/i });
 
     const violaciones = await revisar();
     expect(describir(violaciones)).toBe('');

@@ -8,7 +8,7 @@
  * el router del cliente haga lo suyo.
  *
  * Las variables (STEAM_API_KEY, SESSION_SECRET…) llegan como bindings en `env`.
- * Acá no existe process.env, y readEnv() ya lo tiene en cuenta.
+ * Aquí no existe process.env, y readEnv() ya lo tiene en cuenta.
  */
 import type { ExecutionContext } from 'hono';
 import { createApp } from '../app';
@@ -29,7 +29,7 @@ export default {
     if (env.ASSETS) {
       return await env.ASSETS.fetch(request);
     }
-    // Sin binding de estáticos (p. ej. `wrangler dev` sin assets) igual contestamos.
+    // Sin binding de estáticos (p. ej. `wrangler dev` sin assets) contestamos de todos modos.
     return await app.fetch(request, env, ctx);
   },
 };

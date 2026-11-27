@@ -121,7 +121,7 @@ export function createMockSteamApi(): SteamApi {
 function appHasStats(appid: number): boolean {
   const fixture = parseSteam(ownedGamesResponse, ownedGames, 'mock GetOwnedGames');
   const game = (fixture.response.games ?? []).find((entry) => entry.appid === appid);
-  // Un appid que no está en la biblioteca de ejemplo igual puede tener logros.
+  // Un appid que no está en la biblioteca de ejemplo puede tener logros de todos modos.
   return game ? game.has_community_visible_stats === true : true;
 }
 

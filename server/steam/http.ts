@@ -18,7 +18,7 @@ export interface SteamRawResult {
 }
 
 /**
- * Única puerta de salida hacia Steam. La clave se añade acá y nunca se
+ * Única puerta de salida hacia Steam. La clave se añade aquí y nunca se
  * incluye en mensajes de error ni en logs.
  */
 export async function steamFetch(request: SteamRequest, apiKey?: string): Promise<SteamRawResult> {

@@ -41,7 +41,7 @@ describe('con un paquete de guía completo', () => {
     expect(lista.getAllByText('Se puede perder')).toHaveLength(2);
     expect(lista.getAllByText('Historia')).toHaveLength(1);
     expect(lista.getAllByText('Sin clasificar')).toHaveLength(76);
-    expect(screen.getByText('Completá el encargo largo antes de cerrar el capítulo.')).toBeTruthy();
+    expect(screen.getByText('Completa el encargo largo antes de cerrar el capítulo.')).toBeTruthy();
     expect(screen.getByText('Queda fuera de alcance al pasar al Capítulo 2.')).toBeTruthy();
   });
 

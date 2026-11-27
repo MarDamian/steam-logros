@@ -28,7 +28,7 @@ const FILAS: Fila[] = [
   {
     en: 'Father and Son',
     type: 'cualquier-momento',
-    how: 'Conseguí los otros 36 logros. No hay nada perdible: todo se puede terminar después de los créditos, en exploración libre.',
+    how: 'Consigue los otros 36 logros. No hay nada perdible: todo se puede terminar después de los créditos, en exploración libre.',
   },
   {
     en: 'The Journey Begins',
@@ -39,13 +39,13 @@ const FILAS: Fila[] = [
   {
     en: 'A New Friend',
     type: 'historia',
-    how: 'Historia: atravesá el bosque de la Bruja.',
+    how: 'Historia: atraviesa el bosque de la Bruja.',
     description: 'Sobrevivir al bosque de la Bruja.',
   },
   {
     en: 'Feels Like Home',
     type: 'historia',
-    how: 'Historia: terminá el primer viaje a Alfheim.',
+    how: 'Historia: termina el primer viaje a Alfheim.',
     description: 'Permitir que los elfos de luz vuelvan a casa.',
   },
   {
@@ -81,7 +81,7 @@ const FILAS: Fila[] = [
   {
     en: 'Past Haunts',
     type: 'historia',
-    how: 'Historia: escapá de Helheim.',
+    how: 'Historia: escapa de Helheim.',
     description: 'Salir de Helheim en el barco.',
   },
   {
@@ -99,137 +99,137 @@ const FILAS: Fila[] = [
   {
     en: 'Beneath the Surface',
     type: 'cualquier-momento',
-    how: 'Completá todo lo del Lago de los Nueve: misiones, cofres y coleccionables. Sale de paso al ir por los demás logros de coleccionables.',
+    how: 'Completa todo lo del Lago de los Nueve: misiones, cofres y coleccionables. Sale de paso al ir por los demás logros de coleccionables.',
     description: 'Explorar todo lo que ofrece el Lago de los Nueve.',
   },
   {
     en: 'Death Happened Here',
     type: 'cualquier-momento',
-    how: 'Explorá Veithurgard por completo: el castillo y sus profundidades (con el trol), el lago y la isla opcional. Se abre con una de las tareas de los enanos.',
+    how: 'Explora Veithurgard por completo: el castillo y sus profundidades (con el trol), el lago y la isla opcional. Se abre con una de las tareas de los enanos.',
     description: 'Explorar Veithurgard por completo.',
   },
   {
     en: 'Trilingual',
     type: 'cualquier-momento',
-    how: 'Abrí los 8 cofres morados con cara para juntar las cifras de idioma de Muspelheim y Niflheim.',
+    how: 'Abre los 8 cofres morados con cara para juntar las cifras de idioma de Muspelheim y Niflheim.',
   },
   {
     en: 'Dwarven Ingenuity',
     type: 'cualquier-momento',
-    how: 'Mejorá cualquier pieza de armadura en la tienda de Brok o Sindri.',
+    how: 'Mejora cualquier pieza de armadura en la tienda de Brok o Sindri.',
   },
   {
     en: 'Nice Moves',
     type: 'cualquier-momento',
-    how: 'Conseguí una gema de ataque rúnico. Salen de los cofres legendarios dorados.',
+    how: 'Consigue una gema de ataque rúnico. Salen de los cofres legendarios dorados.',
   },
   {
     en: 'Iðunn’s Orchard',
     type: 'cualquier-momento',
-    how: 'Juntá 9 manzanas de Iðunn de los cofres de las Nornas (los de tres sellos rúnicos) para llenar la barra de salud.',
+    how: 'Junta 9 manzanas de Iðunn de los cofres de las Nornas (los de tres sellos rúnicos) para llenar la barra de salud.',
   },
   {
     en: 'Quick Tempered',
     type: 'cualquier-momento',
-    how: 'Juntá 9 cuernos de Mímir de los cofres de las Nornas para llenar la barra de ira.',
+    how: 'Junta 9 cuernos de Mímir de los cofres de las Nornas para llenar la barra de ira.',
   },
   {
     en: 'Best Dressed',
     type: 'cualquier-momento',
-    how: 'Fabricá cualquier vestimenta para Atreus en la tienda de Brok o Sindri.',
+    how: 'Fabrica cualquier vestimenta para Atreus en la tienda de Brok o Sindri.',
   },
   {
     en: 'Enchanted',
     type: 'cualquier-momento',
-    how: 'Poné un encantamiento en cualquier pieza de armadura.',
+    how: 'Pon un encantamiento en cualquier pieza de armadura.',
   },
   {
     en: 'All Will Fall',
     type: 'cualquier-momento',
-    how: 'Matá a 1000 enemigos en total. Lo que falte se completa rápido con las pruebas de Muspelheim o en Niflheim.',
+    how: 'Mata a 1000 enemigos en total. Lo que falte se completa rápido con las pruebas de Muspelheim o en Niflheim.',
   },
   {
     en: 'Dangerous Skies',
     type: 'cualquier-momento',
-    how: 'Liberá a los 3 dragones encadenados de Midgard. Cada uno está en una zona de los favores de los enanos.',
+    how: 'Libera a los 3 dragones encadenados de Midgard. Cada uno está en una zona de los favores de los enanos.',
   },
   {
     en: 'Like Oil and Water',
     type: 'cualquier-momento',
-    how: 'Completá todos los favores de Brok y Sindri. Los últimos se abren con las zonas del final.',
+    how: 'Completa todos los favores de Brok y Sindri. Los últimos se abren con las zonas del final.',
   },
   {
     en: 'Curator',
     type: 'cualquier-momento',
-    how: 'Juntá todos los hallazgos (artefactos) de cofres y cadáveres. Van por grupos de cada zona; el diario dice cuáles faltan.',
+    how: 'Junta todos los hallazgos (artefactos) de cofres y cadáveres. Van por grupos de cada zona; el diario dice cuáles faltan.',
   },
   {
     en: 'Allfather Blinded',
     type: 'cualquier-momento',
-    how: 'Destruí los 51 cuervos de Odín (los verdes brillantes) tirándoles el hacha. Los de Helheim necesitan que Atreus active un cristal rojo.',
+    how: 'Destruye los 51 cuervos de Odín (los verdes brillantes) tirándoles el hacha. Los de Helheim necesitan que Atreus active un cristal rojo.',
     warning: 'El de la cámara oculta de Wildwoods solo se puede alcanzar después de la historia.',
   },
   {
     en: 'The Best Moves',
     type: 'cualquier-momento',
-    how: 'Mejorá un ataque rúnico hasta el máximo en la tienda de los enanos.',
+    how: 'Mejora un ataque rúnico hasta el máximo en la tienda de los enanos.',
   },
   {
     en: 'Worthy',
     type: 'cualquier-momento',
-    how: 'Llevá el hacha Leviatán al nivel 6. La última pieza sale de un cofre de Niflheim.',
+    how: 'Lleva el hacha Leviatán al nivel 6. La última pieza sale de un cofre de Niflheim.',
     warning: CIFRAS,
   },
   {
     en: 'Why Fight It?',
     type: 'cualquier-momento',
-    how: 'Completá las pruebas de Muspelheim, vencé a la valquiria de la cima y canjeá la recompensa con los enanos para la última mejora.',
+    how: 'Completa las pruebas de Muspelheim, vence a la valquiria de la cima y canjea la recompensa con los enanos para la última mejora.',
     warning: CIFRAS,
     description: 'Mejorar las Espadas del Caos por completo.',
   },
   {
     en: 'Path of the Zealot',
     type: 'cualquier-momento',
-    how: 'Vencé a los Viajeros (minijefes errantes de Midgard) hasta tener los materiales de su armadura completa.',
+    how: 'Vence a los Viajeros (minijefes errantes de Midgard) hasta tener los materiales de su armadura completa.',
   },
   {
     en: 'Primordial',
     type: 'cualquier-momento',
-    how: 'Vencé a los Antiguos (los gólems de piedra) hasta tener los materiales de su armadura completa.',
+    how: 'Vence a los Antiguos (los gólems de piedra) hasta tener los materiales de su armadura completa.',
   },
   {
     en: 'Unfinished Business',
     type: 'cualquier-momento',
-    how: 'Completá los favores de los espíritus extraviados del Lago de los Nueve.',
+    how: 'Completa los favores de los espíritus extraviados del Lago de los Nueve.',
   },
   {
     en: 'Treasure Hunter',
     type: 'cualquier-momento',
-    how: 'Encontrá los 12 mapas del tesoro y desenterrá cada punto. Algunos necesitan zonas de los favores de los enanos o el Bifröst.',
+    how: 'Encuentra los 12 mapas del tesoro y desentierra cada punto. Algunos necesitan zonas de los favores de los enanos o el Bifröst.',
   },
   {
     en: 'The Truth',
     type: 'cualquier-momento',
-    how: 'Leé los 11 santuarios de los Jötnar. El 8 está escondido en el templo de Týr y el 11 en Muspelheim.',
+    how: 'Lee los 11 santuarios de los Jötnar. El 8 está escondido en el templo de Týr y el 11 en Muspelheim.',
     warning: 'El santuario 11 necesita Muspelheim, que se abre con las cifras de «Trilingüe».',
   },
   {
     en: 'Fire and Brimstone',
     type: 'cualquier-momento',
-    how: 'Superá todas las pruebas de Muspelheim. Las difíciles conviene dejarlas para después de la historia, con mejor equipo.',
+    how: 'Supera todas las pruebas de Muspelheim. Las difíciles conviene dejarlas para después de la historia, con mejor equipo.',
     warning: CIFRAS,
   },
   {
     en: 'Darkness and Fog',
     type: 'cualquier-momento',
-    how: 'Juntá ecos de niebla en el laberinto de Niflheim y abrí todos los cofres de la cámara central del taller.',
-    warning: 'Si morís en Niflheim perdés los ecos de niebla que llevás encima. ' + CIFRAS,
+    how: 'Junta ecos de niebla en el laberinto de Niflheim y abre todos los cofres de la cámara central del taller.',
+    warning: 'Si mueres en Niflheim pierdes los ecos de niebla que llevas encima. ' + CIFRAS,
   },
   {
     en: 'Chooser of the Slain',
     type: 'cualquier-momento',
     how:
-      'Vencé a las 8 valquirias (seis en las cámaras ocultas de Odín por Midgard, una en Muspelheim y una en Niflheim). Con sus ocho yelmos en ' +
+      'Vence a las 8 valquirias (seis en las cámaras ocultas de Odín por Midgard, una en Muspelheim y una en Niflheim). Con sus ocho yelmos en ' +
       'el Consejo de las Valquirias aparece la Reina, la novena. Es el logro más difícil.',
     warning: 'Las cámaras ocultas se abren con el cincel que da la historia; después de los créditos todas las valquirias quedan en el mapa.',
   },

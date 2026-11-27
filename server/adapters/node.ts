@@ -23,7 +23,7 @@ if (existsSync(indexPath)) {
   app.get('/*', (c) => c.html(readFileSync(indexPath, 'utf8')));
 } else {
   app.get('/', (c) =>
-    c.text('Solo la API está levantada. Para el frontend corré `npm run dev` o `npm run build`.', 200),
+    c.text('Solo la API está levantada. Para el frontend corre `npm run dev` o `npm run build`.', 200),
   );
 }
 

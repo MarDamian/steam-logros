@@ -7,7 +7,7 @@ interface Props {
   nameOf: (apiName: string) => string;
 }
 
-/** El panel del que se trata todo esto: qué se pierde si avanzás. */
+/** El panel del que se trata todo esto: qué se pierde si avanzas. */
 export function PointsOfNoReturn({ warnings, nameOf }: Props) {
   const { t, formatNumber } = useI18n();
   if (warnings.length === 0) return null;

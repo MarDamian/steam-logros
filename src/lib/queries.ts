@@ -44,7 +44,7 @@ export function useLibrary(steamid: string | null) {
 
 /**
  * Lee la biblioteca que ya esté en caché sin pedirla. Sirve para sacar el
- * nombre de tienda de un juego sin gastar una llamada a Steam: si venís de la
+ * nombre de tienda de un juego sin gastar una llamada a Steam: si vienes de la
  * biblioteca ya está, y si entraste por un enlace compartido simplemente no hay.
  */
 export function useCachedLibrary(steamid: string | null) {
@@ -109,7 +109,7 @@ function hydrateFromCache(
 
 /**
  * GetOwnedGames no trae el conteo de logros, así que hay que preguntar juego por
- * juego. Acá se encolan los appids y se piden en lotes, de uno en uno, para no
+ * juego. Aquí se encolan los appids y se piden en lotes, de uno en uno, para no
  * castigar a Steam ni al servidor. Cada resultado se guarda además en la caché
  * de TanStack Query, así vuelve a estar disponible al navegar de ida y vuelta.
  */

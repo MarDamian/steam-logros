@@ -72,7 +72,7 @@ export interface VerifyOptions {
 
 /**
  * Valida la aserción que vuelve de Steam. Primero todo lo que se puede
- * comprobar sin red, y recién al final la consulta a Steam.
+ * comprobar sin red, y solo al final la consulta a Steam.
  */
 export async function verifyAssertion(params: URLSearchParams, options: VerifyOptions): Promise<VerifyResult> {
   const get = (name: string) => params.get(`openid.${name}`) ?? '';

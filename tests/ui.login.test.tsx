@@ -13,7 +13,7 @@ describe('botón de entrar con Steam', () => {
     renderApp('/');
 
     const boton = await screen.findByRole<HTMLButtonElement>('button', { name: /Entrar con Steam/i });
-    await screen.findByText(/solo sirve para saber quién sos/i);
+    await screen.findByText(/solo sirve para saber quién eres/i);
     expect(boton.disabled).toBe(false);
   });
 

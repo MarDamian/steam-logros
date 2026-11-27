@@ -26,7 +26,7 @@ const idSchema = z
   .string()
   .min(1)
   .max(64)
-  .regex(/^[a-z0-9][a-z0-9-]*$/, 'usá minúsculas, números y guiones');
+  .regex(/^[a-z0-9][a-z0-9-]*$/, 'usa minúsculas, números y guiones');
 
 const chapterSchema = z.object({
   id: idSchema,

@@ -19,7 +19,7 @@ export async function enforceRateLimit(
   const window = Math.floor(Date.now() / 1000 / options.windowSeconds);
   const count = await cache.increment(`rl:${ip}:${window}`, options.windowSeconds + 5);
   if (count > options.limit) {
-    throw new ApiError('RATE_LIMITED', 'Demasiadas peticiones. Esperá un momento.');
+    throw new ApiError('RATE_LIMITED', 'Demasiadas peticiones. Espera un momento.');
   }
 }
 

@@ -16,7 +16,7 @@ todas las pruebas, así `npm test` no necesita clave ni red.
 | `player-summaries*.json`, `vanity-*.json`, `achievements-private.json`, `achievements-nostats.json` | Respuestas **inventadas** que reproducen los casos de perfil público, perfil privado, juego sin logros y URL personalizada inexistente. |
 
 Los nombres y descripciones de logros son textos de Game Science / Valve y están
-acá solo como datos de prueba de la integración.
+aquí solo como datos de prueba de la integración.
 
 ## Regenerar
 

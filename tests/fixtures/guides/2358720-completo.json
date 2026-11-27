@@ -13,22 +13,22 @@
     { "id": "capitulo-3", "order": 3, "name": "Capítulo 3" }
   ],
   "achievements": {
-    "81001": { "type": "historia", "chapter": "prologo", "how": "Terminá el prólogo." },
+    "81001": { "type": "historia", "chapter": "prologo", "how": "Termina el prólogo." },
     "81003": {
       "type": "perdible",
       "chapter": "capitulo-1",
-      "how": "Hablá con el guardián antes de pelear.",
-      "warning": "Si avanzás sin hablarle, se va y no vuelve en esta partida.",
+      "how": "Habla con el guardián antes de pelear.",
+      "warning": "Si avanzas sin hablarle, se va y no vuelve en esta partida.",
       "pointOfNoReturn": "fin-capitulo-1"
     },
     "81024": {
       "type": "perdible",
       "chapter": "capitulo-1",
-      "how": "Completá el encargo largo antes de cerrar el capítulo.",
+      "how": "Completa el encargo largo antes de cerrar el capítulo.",
       "warning": "Queda fuera de alcance al pasar al Capítulo 2.",
       "pointOfNoReturn": "fin-capitulo-1"
     },
-    "81060": { "type": "cualquier-momento", "how": "Juntá los cuatro artefactos cuando quieras." },
+    "81060": { "type": "cualquier-momento", "how": "Junta los cuatro artefactos cuando quieras." },
     "81081": { "type": "ng+", "chapter": "capitulo-3", "how": "Necesita una segunda vuelta." },
     "81002": { "type": "sin-clasificar" }
   },

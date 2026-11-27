@@ -157,7 +157,7 @@ export function createLiveSteamApi(env: Env, cache: CacheStore): SteamApi {
     },
 
     async getProgressSummary(steamid, appid) {
-      // Esto se cachea aunque falle. Steam contesta 502 cuando lo apuran, y una
+      // Esto se cachea aunque falle. Steam contesta 502 cuando recibe demasiadas llamadas seguidas, y una
       // biblioteca grande puede pedir cientos de juegos: sin esto, una ventana
       // de 502 hace que cada recarga vuelva a castigar a Steam con todo.
       const key = `sum:${steamid}:${appid}`;

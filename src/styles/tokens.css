@@ -1,4 +1,4 @@
-/* Paleta y medidas. Todo el color de la app sale de acá: la fase 3 puede
+/* Paleta y medidas. Todo el color de la app sale de aquí: la fase 3 puede
    retematizar sin tocar componentes. Contraste verificado sobre --bg. */
 :root {
   color-scheme: dark light;

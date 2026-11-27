@@ -1,8 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // Nombre del Worker al que se despliega. `wrangler deploy` lo lee de acá, así
+  // Nombre del Worker al que se despliega. `wrangler deploy` lo lee de aquí, así
   // que tiene que coincidir con el Worker que exista en la cuenta — no con el
-  // nombre del repo, que acá es "steam-logros". Si clonás este repo, cambialo
+  // nombre del repo, que aquí es "steam-logros". Si clonas este repo, cámbialo
   // por el tuyo.
   "name": "steam-logros-cf",
   "main": "server/adapters/worker.ts",
@@ -26,13 +26,13 @@
     "run_worker_first": ["/api/*"]
   },
 
-  // Caché de las respuestas de Steam. Va declarada acá y no solo en el panel:
+  // Caché de las respuestas de Steam. Va declarada aquí y no solo en el panel:
   // `wrangler deploy` reemplaza los bindings con los de este archivo, así que un
   // binding agregado a mano desde el panel lo borraría el próximo despliegue.
   //
-  // Si clonás este repo, creá tu propio namespace con
+  // Si clonas este repo, crea tu propio namespace con
   //   npx wrangler kv namespace create CACHE
-  // y reemplazá el id. O borrá este bloque entero: la app funciona igual, con la
+  // y reemplaza el id. O borra este bloque entero: la app funciona igual, con la
   // caché en memoria del isolate (server/cache/index.ts lo detecta solo).
   "kv_namespaces": [
     {

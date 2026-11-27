@@ -38,7 +38,7 @@ afterEach(() => cleanup());
 describe('inicio', () => {
   it('avisa que el servidor está en modo ejemplo y deja entrar con un SteamID64', async () => {
     renderApp('/');
-    expect(await screen.findByRole('heading', { name: /Mirá tus logros de Steam/i })).toBeTruthy();
+    expect(await screen.findByRole('heading', { name: /Mira tus logros de Steam/i })).toBeTruthy();
     expect(await screen.findByText(/modo ejemplo/i)).toBeTruthy();
 
     const input = screen.getByLabelText(/SteamID64 o URL del perfil/i);
